@@ -11,14 +11,14 @@ or open the solution file. To browse by date, explore the year folders.
 
 <!-- INDEX:START -->
 
-**12 problems documented** &nbsp;·&nbsp; 4 Easy &nbsp;·&nbsp; 8 Medium &nbsp;·&nbsp; 0 Hard &nbsp;|&nbsp; 49 solves in total
+**12 problems documented** &nbsp;·&nbsp; 4 Easy &nbsp;·&nbsp; 8 Medium &nbsp;·&nbsp; 0 Hard &nbsp;|&nbsp; 50 solves in total
 
 | # | Problem | Difficulty | Solved | Last Solved | Solution |
 |---|---------|------------|--------|-------------|----------|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/description/) | Easy | 6x | 2026-11-25 | [code](2026/2026-11/2026-11-25/1.md) |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/description/) | Medium | 1x | 2026-11-26 | [code](2026/2026-11/2026-11-26/11.md) |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/description/) | Medium | 2x | 2026-11-30 | [code](2026/2026-11/2026-11-30/15.md) |
-| 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/description/) | Medium | 4x | 2026-08-31 | [code](2026/2026-08/2026-08-31/36.md) |
+| 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/description/) | Medium | 5x | 2026-11-30 | [code](2026/2026-11/2026-11-30/36.md) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/description/) | Medium | 5x | 2026-08-31 | [code](2026/2026-08/2026-08-31/49.md) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/description/) | Easy | 4x | 2026-11-27 | [code](2026/2026-11/2026-11-27/125.md) |
 | 167 | [Two Sum II Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/description/) | Medium | 3x | 2026-11-28 | [code](2026/2026-11/2026-11-28/167.md) |
