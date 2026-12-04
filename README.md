@@ -11,7 +11,7 @@ or open the solution file. To browse by date, explore the year folders.
 
 <!-- INDEX:START -->
 
-**17 problems documented** &nbsp;·&nbsp; 5 Easy &nbsp;·&nbsp; 11 Medium &nbsp;·&nbsp; 1 Hard &nbsp;|&nbsp; 60 solves in total
+**18 problems documented** &nbsp;·&nbsp; 5 Easy &nbsp;·&nbsp; 12 Medium &nbsp;·&nbsp; 1 Hard &nbsp;|&nbsp; 61 solves in total
 
 | # | Problem | Difficulty | Solved | Last Solved | Solution |
 |---|---------|------------|--------|-------------|----------|
@@ -19,6 +19,7 @@ or open the solution file. To browse by date, explore the year folders.
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/description/) | Medium | 2x | 2026-12-04 | [code](2026/2026-12/2026-12-04/11.md) |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/description/) | Medium | 2x | 2026-11-30 | [code](2026/2026-11/2026-11-30/15.md) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/description/) | Easy | 3x | 2026-12-04 | [code](2026/2026-12/2026-12-04/20.md) |
+| 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/description/) | Medium | 1x | 2026-12-04 | [code](2026/2026-12/2026-12-04/33.md) |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/description/) | Medium | 5x | 2026-11-30 | [code](2026/2026-11/2026-11-30/36.md) |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/description/) | Hard | 2x | 2026-12-02 | [code](2026/2026-12/2026-12-02/42.md) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/description/) | Medium | 5x | 2026-08-31 | [code](2026/2026-08/2026-08-31/49.md) |
