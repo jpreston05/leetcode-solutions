@@ -11,7 +11,7 @@ or open the solution file. To browse by date, explore the year folders.
 
 <!-- INDEX:START -->
 
-**16 problems documented** &nbsp;·&nbsp; 5 Easy &nbsp;·&nbsp; 10 Medium &nbsp;·&nbsp; 1 Hard &nbsp;|&nbsp; 59 solves in total
+**17 problems documented** &nbsp;·&nbsp; 5 Easy &nbsp;·&nbsp; 11 Medium &nbsp;·&nbsp; 1 Hard &nbsp;|&nbsp; 60 solves in total
 
 | # | Problem | Difficulty | Solved | Last Solved | Solution |
 |---|---------|------------|--------|-------------|----------|
@@ -24,6 +24,7 @@ or open the solution file. To browse by date, explore the year folders.
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/description/) | Medium | 5x | 2026-08-31 | [code](2026/2026-08/2026-08-31/49.md) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/description/) | Easy | 4x | 2026-11-27 | [code](2026/2026-11/2026-11-27/125.md) |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/description/) | Medium | 2x | 2026-12-01 | [code](2026/2026-12/2026-12-01/128.md) |
+| 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/description/) | Medium | 1x | 2026-12-04 | [code](2026/2026-12/2026-12-04/153.md) |
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/description/) | Medium | 1x | 2026-12-02 | [code](2026/2026-12/2026-12-02/155.md) |
 | 167 | [Two Sum II Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/description/) | Medium | 3x | 2026-11-28 | [code](2026/2026-11/2026-11-28/167.md) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/description/) | Easy | 5x | 2026-11-26 | [code](2026/2026-11/2026-11-26/217.md) |
