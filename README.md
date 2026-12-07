@@ -11,11 +11,11 @@ or open the solution file. To browse by date, explore the year folders.
 
 <!-- INDEX:START -->
 
-**18 problems documented** &nbsp;·&nbsp; 5 Easy &nbsp;·&nbsp; 12 Medium &nbsp;·&nbsp; 1 Hard &nbsp;|&nbsp; 61 solves in total
+**18 problems documented** &nbsp;·&nbsp; 5 Easy &nbsp;·&nbsp; 12 Medium &nbsp;·&nbsp; 1 Hard &nbsp;|&nbsp; 62 solves in total
 
 | # | Problem | Difficulty | Solved | Last Solved | Solution |
 |---|---------|------------|--------|-------------|----------|
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/description/) | Easy | 6x | 2026-11-25 | [code](2026/2026-11/2026-11-25/1.md) |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/description/) | Easy | 7x | 2026-12-07 | [code](2026/2026-12/2026-12-07/1.md) |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/description/) | Medium | 2x | 2026-12-04 | [code](2026/2026-12/2026-12-04/11.md) |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/description/) | Medium | 2x | 2026-11-30 | [code](2026/2026-11/2026-11-30/15.md) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/description/) | Easy | 3x | 2026-12-04 | [code](2026/2026-12/2026-12-04/20.md) |
