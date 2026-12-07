@@ -11,7 +11,7 @@ or open the solution file. To browse by date, explore the year folders.
 
 <!-- INDEX:START -->
 
-**18 problems documented** &nbsp;·&nbsp; 5 Easy &nbsp;·&nbsp; 12 Medium &nbsp;·&nbsp; 1 Hard &nbsp;|&nbsp; 62 solves in total
+**19 problems documented** &nbsp;·&nbsp; 6 Easy &nbsp;·&nbsp; 12 Medium &nbsp;·&nbsp; 1 Hard &nbsp;|&nbsp; 63 solves in total
 
 | # | Problem | Difficulty | Solved | Last Solved | Solution |
 |---|---------|------------|--------|-------------|----------|
@@ -23,6 +23,7 @@ or open the solution file. To browse by date, explore the year folders.
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/description/) | Medium | 5x | 2026-11-30 | [code](2026/2026-11/2026-11-30/36.md) |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/description/) | Hard | 2x | 2026-12-02 | [code](2026/2026-12/2026-12-02/42.md) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/description/) | Medium | 5x | 2026-08-31 | [code](2026/2026-08/2026-08-31/49.md) |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/) | Easy | 1x | 2026-12-07 | [code](2026/2026-12/2026-12-07/121.md) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/description/) | Easy | 4x | 2026-11-27 | [code](2026/2026-11/2026-11-27/125.md) |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/description/) | Medium | 2x | 2026-12-01 | [code](2026/2026-12/2026-12-01/128.md) |
 | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/description/) | Medium | 1x | 2026-12-04 | [code](2026/2026-12/2026-12-04/153.md) |
