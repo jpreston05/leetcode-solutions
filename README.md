@@ -11,7 +11,7 @@ or open the solution file. To browse by date, explore the year folders.
 
 <!-- INDEX:START -->
 
-**19 problems documented** &nbsp;·&nbsp; 6 Easy &nbsp;·&nbsp; 12 Medium &nbsp;·&nbsp; 1 Hard &nbsp;|&nbsp; 64 solves in total
+**19 problems documented** &nbsp;·&nbsp; 6 Easy &nbsp;·&nbsp; 12 Medium &nbsp;·&nbsp; 1 Hard &nbsp;|&nbsp; 65 solves in total
 
 | # | Problem | Difficulty | Solved | Last Solved | Solution |
 |---|---------|------------|--------|-------------|----------|
@@ -25,7 +25,7 @@ or open the solution file. To browse by date, explore the year folders.
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/description/) | Medium | 5x | 2026-08-31 | [code](2026/2026-08/2026-08-31/49.md) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/) | Easy | 1x | 2026-12-07 | [code](2026/2026-12/2026-12-07/121.md) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/description/) | Easy | 4x | 2026-11-27 | [code](2026/2026-11/2026-11-27/125.md) |
-| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/description/) | Medium | 2x | 2026-12-01 | [code](2026/2026-12/2026-12-01/128.md) |
+| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/description/) | Medium | 3x | 2026-12-08 | [code](2026/2026-12/2026-12-08/128.md) |
 | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/description/) | Medium | 1x | 2026-12-04 | [code](2026/2026-12/2026-12-04/153.md) |
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/description/) | Medium | 2x | 2026-12-07 | [code](2026/2026-12/2026-12-07/155.md) |
 | 167 | [Two Sum II Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/description/) | Medium | 3x | 2026-11-28 | [code](2026/2026-11/2026-11-28/167.md) |
