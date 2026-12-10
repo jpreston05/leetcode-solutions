@@ -11,7 +11,7 @@ or open the solution file. To browse by date, explore the year folders.
 
 <!-- INDEX:START -->
 
-**20 problems documented** &nbsp;·&nbsp; 6 Easy &nbsp;·&nbsp; 13 Medium &nbsp;·&nbsp; 1 Hard &nbsp;|&nbsp; 67 solves in total
+**20 problems documented** &nbsp;·&nbsp; 6 Easy &nbsp;·&nbsp; 13 Medium &nbsp;·&nbsp; 1 Hard &nbsp;|&nbsp; 68 solves in total
 
 | # | Problem | Difficulty | Solved | Last Solved | Solution |
 |---|---------|------------|--------|-------------|----------|
@@ -22,7 +22,7 @@ or open the solution file. To browse by date, explore the year folders.
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/description/) | Easy | 3x | 2026-12-04 | [code](2026/2026-12/2026-12-04/20.md) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/description/) | Medium | 2x | 2026-12-08 | [code](2026/2026-12/2026-12-08/33.md) |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/description/) | Medium | 5x | 2026-11-30 | [code](2026/2026-11/2026-11-30/36.md) |
-| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/description/) | Hard | 2x | 2026-12-02 | [code](2026/2026-12/2026-12-02/42.md) |
+| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/description/) | Hard | 3x | 2026-12-10 | [code](2026/2026-12/2026-12-10/42.md) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/description/) | Medium | 5x | 2026-08-31 | [code](2026/2026-08/2026-08-31/49.md) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/) | Easy | 1x | 2026-12-07 | [code](2026/2026-12/2026-12-07/121.md) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/description/) | Easy | 4x | 2026-11-27 | [code](2026/2026-11/2026-11-27/125.md) |
