@@ -11,17 +11,17 @@ or open the solution file. To browse by date, explore the year folders.
 
 <!-- INDEX:START -->
 
-**23 problems documented** &nbsp;·&nbsp; 9 Easy &nbsp;·&nbsp; 13 Medium &nbsp;·&nbsp; 1 Hard &nbsp;|&nbsp; 75 solves in total
+**23 problems documented** &nbsp;·&nbsp; 9 Easy &nbsp;·&nbsp; 13 Medium &nbsp;·&nbsp; 1 Hard &nbsp;|&nbsp; 77 solves in total
 
 | # | Problem | Difficulty | Solved | Last Solved | Solution |
 |---|---------|------------|--------|-------------|----------|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/description/) | Easy | 7x | 2026-12-07 | [code](2026/2026-12/2026-12-07/1.md) |
-| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/description/) | Medium | 1x | 2026-12-08 | [code](2026/2026-12/2026-12-08/3.md) |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/description/) | Medium | 2x | 2026-12-15 | [code](2026/2026-12/2026-12-15/3.md) |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/description/) | Medium | 2x | 2026-12-04 | [code](2026/2026-12/2026-12-04/11.md) |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/description/) | Medium | 2x | 2026-11-30 | [code](2026/2026-11/2026-11-30/15.md) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/description/) | Easy | 3x | 2026-12-04 | [code](2026/2026-12/2026-12-04/20.md) |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/description/) | Easy | 1x | 2026-12-10 | [code](2026/2026-12/2026-12-10/21.md) |
-| 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/description/) | Medium | 2x | 2026-12-08 | [code](2026/2026-12/2026-12-08/33.md) |
+| 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/description/) | Medium | 3x | 2026-12-15 | [code](2026/2026-12/2026-12-15/33.md) |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/description/) | Medium | 5x | 2026-11-30 | [code](2026/2026-11/2026-11-30/36.md) |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/description/) | Hard | 3x | 2026-12-10 | [code](2026/2026-12/2026-12-10/42.md) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/description/) | Medium | 5x | 2026-08-31 | [code](2026/2026-08/2026-08-31/49.md) |
