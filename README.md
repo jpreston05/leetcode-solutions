@@ -11,7 +11,7 @@ or open the solution file. To browse by date, explore the year folders.
 
 <!-- INDEX:START -->
 
-**24 problems documented** &nbsp;·&nbsp; 9 Easy &nbsp;·&nbsp; 13 Medium &nbsp;·&nbsp; 2 Hard &nbsp;|&nbsp; 91 solves in total
+**25 problems documented** &nbsp;·&nbsp; 9 Easy &nbsp;·&nbsp; 14 Medium &nbsp;·&nbsp; 2 Hard &nbsp;|&nbsp; 92 solves in total
 
 | # | Problem | Difficulty | Solved | Last Solved | Solution |
 |---|---------|------------|--------|-------------|----------|
@@ -19,6 +19,7 @@ or open the solution file. To browse by date, explore the year folders.
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/description/) | Medium | 3x | 2026-12-22 | [code](2026/2026-12/2026-12-22/3.md) |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/description/) | Medium | 2x | 2026-12-04 | [code](2026/2026-12/2026-12-04/11.md) |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/description/) | Medium | 2x | 2026-11-30 | [code](2026/2026-11/2026-11-30/15.md) |
+| 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/description/) | Medium | 1x | 2026-12-23 | [code](2026/2026-12/2026-12-23/19.md) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/description/) | Easy | 4x | 2026-12-16 | [code](2026/2026-12/2026-12-16/20.md) |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/description/) | Easy | 3x | 2026-12-23 | [code](2026/2026-12/2026-12-23/21.md) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/description/) | Medium | 4x | 2026-12-22 | [code](2026/2026-12/2026-12-22/33.md) |
