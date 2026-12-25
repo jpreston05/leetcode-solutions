@@ -11,7 +11,7 @@ or open the solution file. To browse by date, explore the year folders.
 
 <!-- INDEX:START -->
 
-**25 problems documented** &nbsp;·&nbsp; 9 Easy &nbsp;·&nbsp; 14 Medium &nbsp;·&nbsp; 2 Hard &nbsp;|&nbsp; 92 solves in total
+**25 problems documented** &nbsp;·&nbsp; 9 Easy &nbsp;·&nbsp; 14 Medium &nbsp;·&nbsp; 2 Hard &nbsp;|&nbsp; 93 solves in total
 
 | # | Problem | Difficulty | Solved | Last Solved | Solution |
 |---|---------|------------|--------|-------------|----------|
@@ -31,7 +31,7 @@ or open the solution file. To browse by date, explore the year folders.
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/description/) | Easy | 5x | 2026-12-11 | [code](2026/2026-12/2026-12-11/125.md) |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/description/) | Medium | 4x | 2026-12-17 | [code](2026/2026-12/2026-12-17/128.md) |
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/description/) | Easy | 3x | 2026-12-23 | [code](2026/2026-12/2026-12-23/141.md) |
-| 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/description/) | Medium | 3x | 2026-12-19 | [code](2026/2026-12/2026-12-19/153.md) |
+| 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/description/) | Medium | 4x | 2026-12-26 | [code](2026/2026-12/2026-12-26/153.md) |
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/description/) | Medium | 3x | 2026-12-14 | [code](2026/2026-12/2026-12-14/155.md) |
 | 167 | [Two Sum II Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/description/) | Medium | 5x | 2026-12-21 | [code](2026/2026-12/2026-12-21/167.md) |
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/description/) | Easy | 2x | 2026-12-22 | [code](2026/2026-12/2026-12-22/206.md) |
