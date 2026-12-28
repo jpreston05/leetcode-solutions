@@ -11,7 +11,7 @@ or open the solution file. To browse by date, explore the year folders.
 
 <!-- INDEX:START -->
 
-**25 problems documented** &nbsp;·&nbsp; 9 Easy &nbsp;·&nbsp; 14 Medium &nbsp;·&nbsp; 2 Hard &nbsp;|&nbsp; 94 solves in total
+**26 problems documented** &nbsp;·&nbsp; 9 Easy &nbsp;·&nbsp; 15 Medium &nbsp;·&nbsp; 2 Hard &nbsp;|&nbsp; 95 solves in total
 
 | # | Problem | Difficulty | Solved | Last Solved | Solution |
 |---|---------|------------|--------|-------------|----------|
@@ -40,6 +40,7 @@ or open the solution file. To browse by date, explore the year folders.
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/description/) | Easy | 5x | 2026-11-26 | [code](2026/2026-11/2026-11-26/242.md) |
 | 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/description/) | Medium | 5x | 2026-08-17 | [code](2026/2026-08/2026-08-17/271.md) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/description/) | Medium | 5x | 2026-09-01 | [code](2026/2026-09/2026-09-01/347.md) |
+| 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/description/) | Medium | 1x | 2026-12-28 | [code](2026/2026-12/2026-12-28/424.md) |
 
 <!-- INDEX:END -->
 
